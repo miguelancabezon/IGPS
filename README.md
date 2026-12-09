@@ -11,7 +11,7 @@
   - [x] [Markdown](/temario/4-markdown) ▰▰▰▰▰▰▰▰▰▰ 100%
   - [x] [Plant UML - No UML](/temario/5-plantuml) ▰▰▰▰▰▰▰▰▰▰ 100%
   - [x] [Plant UML - UML](/temario/5-plantuml) ▰▰▰▰▰▰▰▰▰▰ 100%
-- [ ] [Innovación](/temario/6-innovacion-calidad/clase-16-innovacion.md) ▱▱▱▱▱▱▱▱▱▱ 0%
+- [x] [Innovación](/temario/6-innovacion-calidad/clase-16-innovacion.md) ▰▰▰▰▰▰▰▰▰▰ 100%
 - [ ] [Calidad del Software](/temario/6-innovacion-calidad/clase-17-calidad_software.md) ▱▱▱▱▱▱▱▱▱▱ 0%
 
 
