@@ -92,12 +92,13 @@ In this example:
 
 We can also indicate the class to which an instance belongs by using the `objectName : ClassName` notation:
 
-​```plantuml
+​
+```plantuml
 @startuml
 object "ana : Customer" as ana
 object "order01 : Order" as order01
 @enduml
-​```
+```
 
 In this case, `ana` is an instance of the `Customer` class, while `order01` is an instance of the `Order` class.
 
