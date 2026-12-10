@@ -956,9 +956,7 @@ public class OrderService {
 
 ### Final Calculation - Maintainability Index
 
-\[
-MI = 171 - 5.2 \times \ln(\text{Halstead Volume}) - 0.23 \times (\text{Cyclomatic Complexity}) - 16.2 \times \ln(\text{Lines of Code})
-\]
+`MI = 171 - 5.2 * ln(Halstead Volume) - 0.23 * (Cyclomatic Complexity) - 16.2 * ln(Lines of Code)`
 
 > [!NOTE]
 > The Halstead Volume is a metric used to calculate software volume.
