@@ -158,7 +158,6 @@ We can also use an arrow to visually indicate the direction of the relationship:
 @startuml
 object "mechanic01 : Mechanic" as mechanic
 object "tool01 : Tool" as tool
-
 mechanic --> tool : uses
 @enduml
 ```
@@ -177,7 +176,6 @@ In PlantUML, it is represented by the `*--` symbol.
 @startuml
 object "order01 : Order" as order
 object "line01 : OrderLine" as line
-
 order *-- line : contains
 @enduml
 ```
@@ -199,7 +197,6 @@ In PlantUML, it is represented by the `o--` symbol.
 @startuml
 object "team01 : Team" as team
 object "player01 : Player" as player
-
 team o-- player : groups
 @enduml
 ```
@@ -241,7 +238,6 @@ This type of constraint is normally defined in the class diagram, where the mult
 @startuml
 class Customer
 class Order
-
 Customer "1" -- "0..*" Order : places
 @enduml
 ```
@@ -264,30 +260,24 @@ object "ana : Customer" as ana {
     name = "Ana"
     email = "ana@example.com"
 }
-
 object "order01 : Order" as order01 {
     number = "P-001"
     status = "Prepared"
 }
-
 object "order02 : Order" as order02 {
     number = "P-002"
     status = "Pending"
 }
-
 object "line01 : OrderLine" as line01 {
     product = "Keyboard"
     quantity = 1
 }
-
 object "line02 : OrderLine" as line02 {
     product = "Mouse"
     quantity = 2
 }
-
 ana -- order01 : places
 ana -- order02 : places
-
 order01 *-- line01 : contains
 order02 *-- line02 : contains
 @enduml
@@ -325,7 +315,6 @@ In PlantUML, it is represented by `<|--`.
 class BankAccount
 class SavingsAccount
 class InvestmentAccount
-
 BankAccount <|-- SavingsAccount
 BankAccount <|-- InvestmentAccount
 @enduml
@@ -349,22 +338,18 @@ In PlantUML, it is represented by `<|..`.
 interface Vehicle {
     + run()
 }
-
 class Car {
     + run()
     - numWheels = 4
 }
-
 class Boat {
     + run()
     - hasSails = true
 }
-
 class Plane {
     + run()
     - altitude = 10000
 }
-
 Vehicle <|.. Car
 Vehicle <|.. Boat
 Vehicle <|.. Plane
@@ -389,7 +374,6 @@ In PlantUML, dependency relationships are commonly represented using:
 @startuml
 class PaymentService
 class PaymentGateway
-
 PaymentService ..> PaymentGateway : uses
 @enduml
 ```
