@@ -91,7 +91,6 @@ In this example:
 - `as o2` allows you to assign an alias to use that object in other instructions.
 
 We can also indicate the class to which an instance belongs by using the `objectName : ClassName` notation:
-
 ​
 ```plantuml
 @startuml
@@ -106,19 +105,19 @@ In this case, `ana` is an instance of the `Customer` class, while `order01` is a
 
 Objects can contain attributes with specific values. To declare them, we can use the `:` symbol followed by the object name and the attribute:
 
-​```plantuml
+```plantuml
 @startuml
 object user
-
 user : name = "Ana"
 user : age = 25
 user : active = true
 @enduml
-​```
+```
+
 
 It is also possible to group all attributes inside curly braces `{}`:
 
-​```plantuml
+```plantuml
 @startuml
 object "ana : Customer" as ana {
     name = "Ana"
@@ -126,7 +125,7 @@ object "ana : Customer" as ana {
     active = true
 }
 @enduml
-​```
+```
 
 In this example, we can see that the `ana` object contains three attributes with specific values.
 
@@ -144,14 +143,14 @@ An association between classes defines a structural relationship that may exist 
 
 We can represent a link using a line:
 
-​```plantuml
+```plantuml
 @startuml
 object "ana : Customer" as ana
 object "order01 : Order" as order01
 
 ana -- order01 : places
 @enduml
-​```
+```
 
 We can also use an arrow to visually indicate the direction of the relationship:
 
@@ -162,7 +161,7 @@ object "tool01 : Tool" as tool
 
 mechanic --> tool : uses
 @enduml
-​```
+```
 
 A relationship label is added using `:`, followed by the text we want to display.
 
@@ -181,7 +180,8 @@ object "line01 : OrderLine" as line
 
 order *-- line : contains
 @enduml
-​```
+```
+
 
 In this example, `order` represents the composite element and `line` represents one of its parts.
 
@@ -202,7 +202,7 @@ object "player01 : Player" as player
 
 team o-- player : groups
 @enduml
-​```
+```
 
 In this example, the team groups a player, but the player can exist independently of the team.
 
@@ -244,7 +244,7 @@ class Order
 
 Customer "1" -- "0..*" Order : places
 @enduml
-​```
+```
 
 In this example:
 
@@ -257,8 +257,8 @@ It is important to distinguish between the multiplicity defined in an associatio
 
 Let's represent a small order management system. A customer can place several orders, and each order can contain one or more order lines.
 
-​```plantuml
 
+​```plantuml
 @startuml
 object "ana : Customer" as ana {
     name = "Ana"
@@ -291,7 +291,8 @@ ana -- order02 : places
 order01 *-- line01 : contains
 order02 *-- line02 : contains
 @enduml
-​```
+```
+
 
 In this diagram, we can see:
 
@@ -318,6 +319,7 @@ In PlantUML, it is represented by `<|--`.
 
 **Example:**
 
+
 ​```plantuml
 @startuml
 class BankAccount
@@ -327,7 +329,8 @@ class InvestmentAccount
 BankAccount <|-- SavingsAccount
 BankAccount <|-- InvestmentAccount
 @enduml
-​```
+```
+
 
 In this example, `SavingsAccount` and `InvestmentAccount` inherit from `BankAccount`.
 
@@ -341,7 +344,7 @@ In PlantUML, it is represented by `<|..`.
 
 **Example:**
 
-​```plantuml
+```plantuml
 @startuml
 interface Vehicle {
     + run()
@@ -366,7 +369,7 @@ Vehicle <|.. Car
 Vehicle <|.. Boat
 Vehicle <|.. Plane
 @enduml
-​```
+```
 
 In this example, `Vehicle` defines an interface implemented by the `Car`, `Boat`, and `Plane` classes.
 
@@ -381,6 +384,7 @@ In PlantUML, dependency relationships are commonly represented using:
 
 **Example in a class diagram:**
 
+
 ​```plantuml
 @startuml
 class PaymentService
@@ -388,7 +392,8 @@ class PaymentGateway
 
 PaymentService ..> PaymentGateway : uses
 @enduml
-​```
+```
+
 
 In this example, `PaymentService` depends on `PaymentGateway` to perform an operation.
 
