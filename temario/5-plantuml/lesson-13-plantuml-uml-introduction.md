@@ -92,7 +92,7 @@ In this example:
 
 We can also indicate the class to which an instance belongs by using the `objectName : ClassName` notation:
 
-​```mermaid
+​```plantuml
 @startuml
 object "ana : Customer" as ana
 object "order01 : Order" as order01
